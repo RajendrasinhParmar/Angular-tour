@@ -28,7 +28,7 @@
     "@angular/compiler-cli": "^21.2.27",
     "@angular-devkit/build-angular": "~21.2.33",
     "typescript": "~5.9.3",
-    "@angular/cli": "~21.2.33",
+    "@angular/cli": "~22.3.1",
     "@angular/language-service": "^21.2.27",
     "@types/jasmine": "~2.8.6",
     "@types/jasminewd2": "~2.0.3",
